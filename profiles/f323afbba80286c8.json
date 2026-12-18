@@ -1,0 +1,27 @@
+{
+  "video_name": "Vehicle.mp4",
+  "zone_points": [
+    [
+      141,
+      361
+    ],
+    [
+      285,
+      357
+    ],
+    [
+      461,
+      831
+    ],
+    [
+      1,
+      831
+    ]
+  ],
+  "road_width_m": 0.6,
+  "road_length_m": 2.8,
+  "camera_x_m": 0.3,
+  "camera_behind_m": 0.001,
+  "camera_height_m": 0.3,
+  "saved_at": "2026-12-15T20:17:33"
+}
