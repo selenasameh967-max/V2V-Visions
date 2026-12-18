@@ -1,0 +1,9 @@
+# Core application
+streamlit
+ultralytics
+opencv-python-headless
+numpy
+pandas
+streamlit-image-coordinates
+lap
+imageio-ffmpeg
